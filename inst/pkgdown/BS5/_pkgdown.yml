@@ -48,7 +48,7 @@ authors:
 navbar:
   structure:
     left: [reference, articles, news]
-    right: [search, easystats, twitter, github, lightswitch]
+    right: [search, easystats, x, github, lightswitch]
   components:
     reference:
       icon: fa fa-file-code
@@ -65,10 +65,10 @@ navbar:
       text: News
       href: news/index.html
       aria-label: News
-    twitter:
-      icon: fa-twitter
-      href: http://twitter.com/easystats4u
-      aria-label: Twitter
+    x:
+      icon: fa-brands fa-x-twitter
+      href: https://x.com/easystats4u
+      aria-label: X
     easystats:
       icon: fab fa-r-project
       text: easystats
