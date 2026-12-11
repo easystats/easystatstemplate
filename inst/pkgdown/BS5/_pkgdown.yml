@@ -74,14 +74,14 @@ navbar:
       text: easystats
       aria-label: easystats
       menu:
+        - text: easystats
+          href: https://easystats.github.io/easystats/
         - text: bayestestR
           href: https://easystats.github.io/bayestestR/
         - text: correlation
           href: https://easystats.github.io/correlation/
         - text: datawizard
           href: https://easystats.github.io/datawizard/
-        - text: easystats
-          href: https://easystats.github.io/easystats/
         - text: effectsize
           href: https://easystats.github.io/effectsize/
         - text: insight
